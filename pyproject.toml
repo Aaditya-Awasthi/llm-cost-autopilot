@@ -6,7 +6,16 @@ build-backend = "setuptools.build_meta"
 name = "llm-cost-autopilot"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = ["pydantic-settings"]
+dependencies = [
+    "pydantic-settings",
+    "python-dotenv",
+    "pyyaml",
+    "langchain",
+    "langchain-ollama",
+    "langchain-groq",
+    "langchain-google-genai",
+    "pydantic",
+]
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]

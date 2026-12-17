@@ -1,0 +1,11 @@
+prompts:
+  - "Rewrite in capital letters: hello world"
+  - "Extract the email address: Contact us at help@example.com today."
+  - "The shop opens at 9 and closes at 5. When does it close?"
+  - "Convert this date to YYYY-MM-DD: 5 March 2026"
+  - "Classify as positive or negative: The battery died in an hour."
+  - "Summarize in one sentence: Git tracks changes to files so teams can work together and undo mistakes."
+  - "List two pros and two cons of using a database instead of CSV files."
+  - "A train covers 120 km in 1.5 hours. What is its speed? Show the steps."
+  - "Write a four-line story about a robot learning to cook."
+  - "Should a small startup use microservices or a monolith? Justify your choice."

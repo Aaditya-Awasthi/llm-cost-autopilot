@@ -8,4 +8,5 @@ Routes each LLM request to the cheapest model that meets a quality bar.
     copy .env.example .env
 
 ## Status
-Phase 0: project setup
+Phase 1 done: unified model interface, model registry and baseline run.
+Models run through Ollama (local) and Groq. Copy `.env.example` to `.env` and add your Groq key.
