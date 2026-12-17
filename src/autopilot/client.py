@@ -1,13 +1,14 @@
 import time
-from dataclasses import dataclass
 
 from langchain.chat_models import init_chat_model
+from pydantic import BaseModel, ConfigDict
 
 from autopilot.registry import ModelConfig
 
 
-@dataclass(frozen=True)
-class Response:
+class Response(BaseModel):
+    model_config = ConfigDict(frozen=True)
+
     text: str
     input_tokens: int
     output_tokens: int
