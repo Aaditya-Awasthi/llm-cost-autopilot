@@ -1,0 +1,231 @@
+"prompt","tier"
+"Convert to uppercase: good morning",1
+"Convert to lowercase: HELLO TEAM",1
+"Extract the phone number: Call 98765-43210 after 5 pm.",1
+"Extract the email address: Write to support@shop.in for refunds.",1
+"Change this date to YYYY-MM-DD: 14 August 2026",1
+"Remove the extra spaces: This   sentence    has   gaps.",1
+"Reverse this word: router",1
+"Count the words: The quick brown fox jumps.",1
+"Turn this into a bulleted list: milk, eggs, bread, rice",1
+"Sort these numbers in ascending order: 9, 2, 7, 1",1
+"Sort these names alphabetically: Ravi, Anu, Meera, Dev",1
+"Replace 'colour' with 'color': My favourite colour is blue.",1
+"The meeting is on Tuesday at 3 pm. What day is it?",1
+"The ticket costs 250 rupees. What does it cost?",1
+"Riya lives in Pune. Where does Riya live?",1
+"Extract all the years: The firm began in 1998 and listed in 2012.",1
+"Convert to title case: the art of clean code",1
+"Add commas to this number: 1234567",1
+"What is 15 plus 27?",1
+"Convert 5 kilometres to metres.",1
+"Extract the URL: Docs are at https://example.com/help today.",1
+"Put this in quotes: stay curious",1
+"Capitalize the first letter of each sentence: it rained. we stayed in.",1
+"Extract the order ID: Your order ORD-5521 has shipped.",1
+"Convert to snake_case: User Login Count",1
+"Convert to camelCase: total order value",1
+"Remove all punctuation: Wait, what? Really!",1
+"Join these with hyphens: data, driven, design",1
+"Split this into one word per line: red green blue",1
+"Format as JSON: name Asha, age 30",1
+"List only the fruits: apple, chair, mango, table",1
+"The warranty lasts 2 years. How long is the warranty?",1
+"Extract the hashtags: Loving the trip #goa #beach",1
+"What is the last word here: Deploy on Friday evening",1
+"Change 24-hour time to 12-hour: 18:45",1
+"Extract the price: The bag is on sale for Rs 899 only.",1
+"Pluralize these words: box, city, leaf",1
+"Give the abbreviation used here: Send it by EOD (end of day).",1
+"Correct the spelling: recieve the pacakge",1
+"Remove duplicates from: a, b, a, c, b",1
+"Extract the sender's name: Regards, Karan Mehta",1
+"Write the number 42 in words.",1
+"Convert this table row to a sentence: City: Delhi, Temp: 31 C",1
+"Mask all but the last four digits: 9876543210",1
+"Find the month in: Invoice dated 03 March 2026",1
+"What file type is report_final.pdf?",1
+"Trim the greeting from: Hi Sam, the build passed.",1
+"Count the letter 'a' in: banana",1
+"Add a full stop where needed: The server restarted",1
+"Translate 'thank you' into Hindi.",1
+"Extract the postcode: 12 MG Road, Bengaluru 560001",1
+"Convert to a comma-separated line: one / two / three",1
+"Swap first and last name: Sharma Neha",1
+"The library closes at 8. When does it close?",1
+"Extract the version number: Upgrade to release 4.2.1 now.",1
+"Number these items: wake, stretch, run",1
+"Change tabs to spaces in this line: id	name	city",1
+"Give the first three words: Models route requests by difficulty",1
+"Convert 2 hours to minutes.",1
+"Which day is named here: Payment is due next Friday.",1
+"Extract the country: Shipped from Japan last week.",1
+"Wrap this code word in backticks: print",1
+"Remove the word 'very': It is very very hot.",1
+"Round 3.14159 to two decimals.",1
+"Extract the product name: You bought the AeroFan 200 yesterday.",1
+"Change 'I is ready' to correct grammar.",1
+"Is 17 odd or even?",1
+"List the vowels in: keyboard",1
+"Copy only the second sentence: It is late. Go home. Sleep well.",1
+"The API uses port 8080. Which port does it use?",1
+"I am preparing a document for my college assignment about the importance of computers in modern education. Please explain how computers are used by students and teachers, discuss their role in online learning, mention some common educational applications, and explain how they help students access information. Use simple English, divide the answer into suitable headings, and keep the explanation understandable for a first-year college student.",1
+"I recently started learning Python programming and want to understand variables. Explain what variables are, why programmers use them, how to declare them, and provide examples using integers, strings, floating-point numbers, and Boolean values. Also explain how to print variable values and give me a small example program that demonstrates all these concepts.",1
+"Write a detailed but easy-to-understand introduction to artificial intelligence. Explain what AI means, where it is used in everyday life, how it helps businesses, and provide examples from healthcare, education, transportation, and entertainment. Organize the answer using headings and bullet points, and finish with a short conclusion.",1
+"I want to send an email to my professor requesting an extension for submitting my assignment. Write a polite and professional email explaining that I need some additional time, apologizing for the inconvenience, and requesting permission to submit it two days later. Include an appropriate subject line and closing statement.",1
+"Explain the difference between RAM and ROM in computers. Describe their full forms, primary purposes, characteristics, typical uses, and differences in data storage. Include a comparison table with at least five points and conclude by explaining why both are important in a computer system.",1
+"I am planning a five-day beginner workout routine. Create a simple schedule with different exercises for each day, including warm-up, main exercises, and cool-down. Keep the exercises beginner-friendly, avoid complicated equipment, and present the routine in a table with the day, exercise, and duration.",1
+"Explain what a database is and why organizations use databases instead of maintaining information in ordinary text files. Describe tables, rows, columns, primary keys, and foreign keys using a simple student-management database example. Include a few basic SQL commands for creating a table, inserting records, and retrieving information.",1
+"Create a simple travel packing checklist for a student going on a three-day trip. Divide the items into clothing, toiletries, electronics, documents, medicines, and miscellaneous items. Include commonly required items, avoid expensive recommendations, and format the result as a checklist that can be copied into a notes application.",1
+"Explain the working of a basic HTTP request and response cycle. Describe the roles of the client, server, URL, HTTP methods, status codes, request headers, and response body. Give simple examples of GET and POST requests, explain what happens when a browser opens a website, and organize the explanation into clear sections.",1
+"I need a short presentation about renewable energy sources. Explain solar, wind, hydroelectric, geothermal, and biomass energy. For each source, describe how it generates electricity, mention one advantage and one disadvantage, and provide a suggested slide structure for a presentation containing approximately eight slides.",1
+"Summarize in two lines: Python is popular because it is readable and has many libraries.",2
+"Classify this review as positive or negative: The screen is great but it overheats.",2
+"Summarize the difference between a list and a tuple.",2
+"Explain what an API is to a new intern.",2
+"List two pros and two cons of remote work.",2
+"Categorize this ticket as billing, technical or account: I was charged twice.",2
+"Categorize this ticket as billing, technical or account: The app crashes on login.",2
+"Write a short polite email asking for a deadline extension.",2
+"Compare SQL and NoSQL databases in a short table.",2
+"Identify the main complaint: Delivery was quick, but the box was torn and a part was missing.",2
+"What is the tone of this message: Fine. Do whatever you want.",2
+"Group these into categories: python, tiger, java, lion, ruby, leopard",2
+"Summarize the key action items: Ana will fix the bug. Raj will update docs by Monday.",2
+"Explain how HTTP and HTTPS differ.",2
+"Rewrite this to sound professional: hey send me the file asap",2
+"Give a one-paragraph overview of version control.",2
+"Classify the intent: Can I get my money back for last month?",2
+"Explain overfitting with a simple example.",2
+"Suggest three titles for an article about saving water.",2
+"Analyze this feedback and list the themes: Slow checkout, friendly staff, long queue, helpful cashier.",2
+"Describe what this function does: def f(x): return x[::-1]",2
+"Summarize why unit tests matter.",2
+"Is this email spam or not, and why: You have won a prize, click now.",2
+"Outline the steps to set up a virtual environment.",2
+"Explain precision and recall briefly.",2
+"Compare bus and train travel for a daily commute.",2
+"Turn these notes into a status update: API done, tests pending, demo Thursday.",2
+"Label the sentiment of each: Loved it. Meh. Never again.",2
+"Explain what caching does and when it helps.",2
+"Find the root complaint: I reset my password three times and still cannot sign in.",2
+"Write a product description for a steel water bottle.",2
+"Give pros and cons of learning two languages at once.",2
+"Explain the difference between RAM and storage.",2
+"Classify this headline as sports, tech or politics: New chip doubles phone battery life",2
+"Summarize the plot of a typical rags-to-riches story.",2
+"Write a commit message for a change that fixes a login timeout.",2
+"Explain what a REST endpoint is with one example.",2
+"Organize these expenses into needs and wants: rent, games, groceries, concert",2
+"Describe the water cycle in five sentences.",2
+"Rephrase this paragraph more simply: The utilization of excessive jargon impedes comprehension.",2
+"Identify whether this is a fact or an opinion, with a reason: Tea is better than coffee.",2
+"Explain how a hash map finds a value.",2
+"Summarize the advantages of electric scooters.",2
+"Draft a short reply declining a meeting invitation.",2
+"Compare a monolith and microservices in brief.",2
+"Extract the main argument: Cities should add cycle lanes because they cut traffic and pollution.",2
+"Explain supervised and unsupervised learning.",2
+"Create five quiz questions about the solar system.",2
+"Say which of these two sentences is clearer and why: The dog was chased by me. I chased the dog.",2
+"Explain why passwords should be hashed.",2
+"Give a short analysis of this trend: sales were 10, 14, 19, 25 lakh over four months.",2
+"Summarize what Docker is used for.",2
+"Write a brief introduction for a resume of a computer science student.",2
+"Classify the priority as low, medium or high: Payment page is down for all users.",2
+"Explain Big O notation for a linear search.",2
+"List the likely causes of slow home Wi-Fi.",2
+"Describe the difference between a process and a thread.",2
+"Summarize both sides of school uniforms.",2
+"Turn this requirement into a user story: users must be able to export reports.",2
+"Explain what gradient descent does.",2
+"Review this sentence for grammar and explain the fix: Each of the boys have a bike.",2
+"Give an example of inheritance in object oriented programming.",2
+"Compare tea and coffee by caffeine and preparation.",2
+"Explain what a load balancer does.",2
+"Summarize this log: 3 timeouts, then 1 restart, then normal traffic.",2
+"Suggest a study plan for one week of exams.",2
+"Explain the purpose of a .gitignore file.",2
+"Match each tool to its use: Git, Docker, pytest",2
+"Describe the main idea of compound interest.",2
+"Write three FAQ answers about a return policy.",2
+"Design a database schema for a library system and justify each table.",3
+"A startup has 6 months of funding. Should it rewrite its app or add features? Reason step by step.",3
+"Write a short story where a lighthouse keeper receives letters from the future.",3
+"Why might a model score 99% in training but 60% in production? Propose how to diagnose it.",3
+"Design a rate limiter for a public API and discuss the trade-offs.",3
+"A bat and ball cost 110 rupees; the bat costs 100 more than the ball. Explain the trap and solve it.",3
+"Is it ethical to use AI to screen job applicants? Weigh both sides and give a conditional judgment.",3
+"Plan a migration from a monolith to services with no downtime.",3
+"Find the flaw in this argument: our users who enable alerts stay longer, so forcing alerts will retain everyone.",3
+"Prove that there are infinitely many primes.",3
+"Prove it or disprove it: every sorted array search can beat O(log n) using comparisons.",3
+"Design an experiment to test whether a new checkout page raises sales without fooling ourselves.",3
+"Three switches control one bulb in another room. How do you find the right switch in one visit?",3
+"Create a marketing strategy for a college food app with a tiny budget, with priorities and risks.",3
+"Our service is slow only on Mondays at 9 am. Build a debugging plan with hypotheses.",3
+"Invent a board game about urban planning, with rules that create real trade-offs.",3
+"Should a hospital trust a model it cannot explain if it is more accurate? Argue carefully.",3
+"Write a poem about memory that never uses the words remember or forget.",3
+"Design a URL shortener that handles 10,000 requests per second.",3
+"A friend wants to invest all savings in one stock. Write advice that is honest but not preachy.",3
+"Derive the gradient of logistic loss and explain each step.",3
+"Given conflicting reports from two teams about an outage, how would you establish the truth?",3
+"Schedule five tasks with dependencies to finish soonest: A(2), B(3 after A), C(1 after A), D(4 after B and C), E(2 after C).",3
+"Draft a negotiation plan for asking for a higher internship stipend, including likely pushback.",3
+"Explain why this recursive function overflows and redesign it: def f(n): return n + f(n-1)",3
+"Design a fair grading system for group projects and defend it against gaming.",3
+"You have 8 balls and one is heavier. Find it in two weighings and justify why one is not enough.",3
+"Create a dialogue where two scientists disagree without either being wrong.",3
+"Evaluate whether our city should ban private cars downtown, covering second-order effects.",3
+"Design a recommendation system for a new platform with no user history.",3
+"What would break first if our traffic grew 100 times? Explain how you would find out.",3
+"Refactor a 500-line function safely: lay out your strategy and tests.",3
+"Two children want the last slice of cake. Propose a rule and analyse whether it is truly fair.",3
+"Write the opening of a mystery where the narrator is unreliable but never lies.",3
+"Estimate how many auto rickshaws run in Bengaluru and show your assumptions.",3
+"Design an offline-first notes app and resolve sync conflicts.",3
+"A test passes locally but fails in CI one time in ten. Investigate systematically.",3
+"Is correlation ever enough to act on? Discuss with examples and limits.",3
+"Plan a week of meals under a budget that stays balanced and reuses leftovers, and explain choices.",3
+"Devise a strategy to detect fake reviews and explain how attackers would adapt.",3
+"Choose between accuracy and latency for a fraud detector and justify the threshold.",3
+"Write a speech persuading sceptical farmers to try drip irrigation.",3
+"Solve: if all bloops are razzies and some razzies are lazzies, what follows? Explain.",3
+"Design a voting method for a club that resists spoiler candidates.",3
+"Your recommendation engine keeps showing the same items. Diagnose and redesign it.",3
+"Create a threat model for a student portal that stores marks.",3
+"How would you teach recursion to someone who hates maths? Plan the lesson and predict confusions.",3
+"A company's profits rose but cash fell. Reason through possible explanations.",3
+"Invent a new metaphor for machine learning and examine where it fails.",3
+"Design a queue system for a clinic that handles emergencies fairly.",3
+"Decide whether to open-source an internal tool, weighing cost, security and reputation.",3
+"Given only 30 labelled examples, how would you build a reliable text classifier?",3
+"Write a fable about greed with a twist that avoids an obvious moral.",3
+"Find all issues in storing passwords in plain text files and propose a staged fix.",3
+"Why does adding more lanes sometimes worsen traffic? Explain the mechanism and a remedy.",3
+"Build an argument for and against daylight saving, then say what evidence would settle it.",3
+"Design the data model and edge cases for splitting bills among friends.",3
+"Two metrics disagree after an A/B test. What do you conclude and do next?",3
+"Plan how to learn a new codebase in three days with limited help.",3
+"Should self-driving cars favour passengers or pedestrians? Reason through the dilemma.",3
+"What is 1 divided by 0 in mathematics and in IEEE floats, and why do they differ?",3
+"Why is the sky dark at night if there are countless stars?",3
+"Make a robust plan for a college fest if rain is 50% likely.",3
+"Design a caching policy where stale data can cost money.",3
+"Compose a riddle whose answer is time, with two misleading but fair clues.",3
+"Argue whether exams or projects measure skill better, then design a hybrid.",3
+"Your model is biased against short answers. Propose causes, tests and fixes.",3
+"Optimize a delivery route with time windows: describe an approach and its limits.",3
+"How can two people share a secret over a public channel? Explain from first principles.",3
+"Would you ship a feature with a known rare bug? Set out the decision criteria.",3
+"A train travels 60 km at 30 km/h and returns the same distance at 60 km/h. What is its average speed for the entire journey? Explain why the arithmetic mean of the two speeds is incorrect.",3
+"You have 8 balls, one heavier than the others, and a balance scale. Find the heavier ball using only two weighings. Explain the optimal strategy.",3
+"Three boxes are labelled Apples, Oranges, and Mixed, but every label is incorrect. You may pick one fruit from only one box. How can you correctly label all three boxes?",3
+"A disease affects 1% of a population. A test has 99% sensitivity and 95% specificity. If someone tests positive, what is the probability they actually have the disease?",3
+"You have two ropes that each take exactly 60 minutes to burn, but they burn unevenly. How can you measure exactly 45 minutes?",3
+"A system has three components in series with reliabilities 0.9, 0.8, and 0.95. A backup system with reliability 0.85 operates in parallel with the entire system. Assuming independence, calculate overall reliability.",3
+"A fair coin is tossed until two consecutive heads appear. What is the expected number of tosses? Derive your answer.",3
+"You have 25 horses and can race only 5 at a time, with no stopwatch. What is the minimum number of races required to identify the three fastest horses?",3
+"A company reduces prices by 20% and then increases the discounted price by 20%. Is the final price equal to the original? Prove your answer and calculate the net percentage change.",3
+"You have 100 doors, all initially closed. On pass i, you toggle every i-th door. Which doors remain open after 100 passes, and why?",3

@@ -15,6 +15,7 @@ dependencies = [
     "langchain-groq",
     "langchain-google-genai",
     "pydantic",
+    "pandas",
 ]
 
 [project.optional-dependencies]
