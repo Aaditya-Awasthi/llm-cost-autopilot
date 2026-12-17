@@ -1,0 +1,19 @@
+models:
+  local-small:
+    provider: ollama
+    model_id: llama3.2:3b
+    input_price_per_million: 0.0
+    output_price_per_million: 0.0
+    quality_tier: low
+  groq-medium:
+    provider: groq
+    model_id: openai/gpt-oss-20b
+    input_price_per_million: 0.075
+    output_price_per_million: 0.30
+    quality_tier: medium
+  groq-large:
+    provider: groq
+    model_id: openai/gpt-oss-120b
+    input_price_per_million: 0.15
+    output_price_per_million: 0.60
+    quality_tier: high
