@@ -35,6 +35,8 @@ class Autopilot:
                 confidence=decision.confidence,
                 cost_usd=response.cost_usd,
                 latency_s=response.latency_s,
+                input_tokens=response.input_tokens,
+                output_tokens=response.output_tokens,
             )
         )
         return request_id, response, decision
@@ -56,12 +58,13 @@ class Autopilot:
             min_score=self.routing.min_judge_score,
         )
         if verification.passed:
-            self.db.record_verification(request_id, verification.score)
+            self.db.record_verification(request_id, verification.score,verifier_cost_usd=verification.verifier_cost_usd)
         else:
             self.db.record_verification(
                 request_id,
                 verification.score,
                 escalated_model=self.routing.reference_model,
                 cost_delta_usd=verification.reference_cost_usd - response.cost_usd,
+                verifier_cost_usd=verification.verifier_cost_usd,
             )
         return verification
