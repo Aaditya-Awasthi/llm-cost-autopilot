@@ -17,3 +17,9 @@ models:
     input_price_per_million: 0.15
     output_price_per_million: 0.60
     quality_tier: high
+  judge-qwen:
+    provider: groq
+    model_id: qwen/qwen3.8-27b
+    input_price_per_million: 0.80
+    output_price_per_million: 4.00
+    quality_tier: high

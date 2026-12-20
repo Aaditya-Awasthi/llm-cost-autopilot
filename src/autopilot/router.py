@@ -19,6 +19,10 @@ class RoutingConfig(BaseModel):
     tiers: dict[int, str]
     fallback_tier: int
     min_confidence: float = Field(ge=0, le=1)
+    reference_model: str
+    judge_model: str
+    min_judge_score: int = Field(default=4, ge=1, le=5)
+    verify_sample_rate: float = Field(default=0.2, ge=0, le=1)
     quality_thresholds: dict[str, QualityThreshold] = {}
 
     @model_validator(mode="after")
@@ -42,7 +46,8 @@ def load_routing_config(
 ) -> RoutingConfig:
     config = RoutingConfig(**yaml.safe_load(path.read_text(encoding="utf-8")))
     known = registry if registry is not None else load_registry()
-    unknown = [name for name in config.tiers.values() if name not in known]
+    names = [*config.tiers.values(), config.reference_model, config.judge_model]
+    unknown = [name for name in names if name not in known]
     if unknown:
         raise ValueError(f"routing.yaml uses models not in models.yaml: {unknown}")
     return config
