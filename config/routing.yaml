@@ -1,3 +1,7 @@
+reference_model: groq-large
+judge_model: judge-qwen
+min_judge_score: 4
+verify_sample_rate: 0.2   # verify about 20% of cheap-tier requests
 tiers:
   1: local-small
   2: groq-medium

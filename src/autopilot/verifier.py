@@ -27,6 +27,8 @@ class Verification(BaseModel):
     passed: bool
     reference_model: str
     verifier_cost_usd: float
+    reference_text: str
+    reference_cost_usd: float
 
 
 def parse_score(text: str) -> int | None:
@@ -56,5 +58,7 @@ async def verify(
         score=score,
         passed=score >= min_score,
         reference_model=reference_config.model_id,
+        reference_text=reference.text,
+        reference_cost_usd=reference.cost_usd,
         verifier_cost_usd=reference.cost_usd + verdict.cost_usd,
     )
