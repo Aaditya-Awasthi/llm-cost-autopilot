@@ -1,0 +1,16 @@
+tiers:
+  1: local-small
+  2: groq-medium
+  3: groq-large
+
+fallback_tier: 3        # used when the classifier is unsure
+min_confidence: 0.6     # below this, escalate
+
+# What "good enough" means per use case (used by the verifier in Phase 3)
+quality_thresholds:
+  extraction:
+    min_agreement: 0.9
+  classification:
+    min_agreement: 0.85
+  summarization:
+    min_judge_score: 4.0
