@@ -2,11 +2,12 @@ from functools import lru_cache
 
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.linear_model import LogisticRegression
+from sklearn.linear_model import LogisticRegression, LogisticRegressionCV
 from sklearn.pipeline import Pipeline, make_pipeline
 from sklearn.preprocessing import FunctionTransformer, StandardScaler
 
 from autopilot.features import extract_features
+from autopilot.setfit_model import SetFitClassifier
 
 
 def hand_features(prompts):
@@ -24,8 +25,8 @@ def embed(prompts):
     return _encoder().encode(list(prompts))
 
 
-def build_candidates() -> dict[str, Pipeline]:
-    return {
+def build_candidates(include_setfit: bool = False) -> dict[str, Pipeline]:
+    candidates= {
         "logistic": make_pipeline(
             FunctionTransformer(hand_features),
             StandardScaler(),
@@ -39,4 +40,17 @@ def build_candidates() -> dict[str, Pipeline]:
             FunctionTransformer(embed),
             LogisticRegression(max_iter=1000),
         ),
+        "minilm_regularized": make_pipeline(
+            FunctionTransformer(embed),
+            StandardScaler(),
+             LogisticRegressionCV(
+                alphas=[100000, 10000, 1000, 100, 10, 3],
+                cv=5,
+                scoring="accuracy",
+                max_iter=2000,
+            ),
+        ),
     }
+    if include_setfit:
+        candidates["setfit"] = SetFitClassifier()
+    return candidates

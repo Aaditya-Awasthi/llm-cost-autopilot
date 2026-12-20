@@ -22,7 +22,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]
-train = ["sentence-transformers"]
+train = ["sentence-transformers", "setfit", "datasets"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

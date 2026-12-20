@@ -1,4 +1,5 @@
 import statistics
+import sys
 import time
 from pathlib import Path
 
@@ -27,7 +28,7 @@ x_train, x_test, y_train, y_test = split(
     [r.prompt for r in rows], [r.tier for r in rows]
 )
 
-candidates = build_candidates()
+candidates = build_candidates(include_setfit="--setfit" in sys.argv)
 results = []
 for name, model in candidates.items():
     scores = cross_validate(model, x_train, y_train, cv=FOLDS, return_train_score=True)
