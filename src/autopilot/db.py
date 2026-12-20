@@ -83,3 +83,9 @@ class Database:
                 "SELECT * FROM requests WHERE id = ?", (request_id,)
             ).fetchone()
         return dict(row)
+
+    def fetch_failures(self) -> list[dict]:
+        with closing(sqlite3.connect(self.path)) as conn:
+            conn.row_factory = sqlite3.Row
+            rows = conn.execute("SELECT * FROM requests WHERE escalated = 1").fetchall()
+        return [dict(row) for row in rows]
