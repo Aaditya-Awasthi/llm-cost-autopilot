@@ -18,10 +18,12 @@ dependencies = [
     "pandas",
     "scikit-learn",
     "joblib",
+    "fastapi",
+    "uvicorn",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest", "ruff"]
+dev = ["pytest", "ruff","httpx"]
 train = ["sentence-transformers", "setfit", "datasets"]
 dashboard = ["streamlit"]
 
