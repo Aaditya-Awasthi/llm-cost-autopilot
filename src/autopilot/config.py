@@ -10,3 +10,4 @@ class Settings(BaseSettings):
 
     env: str = "dev"
     log_level: str = "INFO"
+    admin_key: str = ""
