@@ -1,14 +1,17 @@
+import secrets
 from contextlib import asynccontextmanager
-from typing import Literal
+from typing import Annotated, Literal
 
 from dotenv import load_dotenv
-from fastapi import BackgroundTasks, FastAPI, HTTPException, Request
+from fastapi import BackgroundTasks, FastAPI, Header, HTTPException, Request
 from pydantic import BaseModel, Field
 
+from autopilot.config import Settings
 from autopilot.db import Database
 from autopilot.registry import load_registry
-from autopilot.router import load_router
+from autopilot.router import RoutingConfig, check_models_exist, load_router
 from autopilot.service import Autopilot
+from autopilot.stats import Stats, compute_stats
 
 
 class Message(BaseModel):
@@ -59,6 +62,10 @@ class ModelInfo(BaseModel):
     output_price_per_million: float
     quality_tier: str
 
+class RoutingUpdate(BaseModel):
+    tiers: dict[int, str] | None = None
+    min_confidence: float | None = Field(default=None, ge=0, le=1)
+    verify_sample_rate: float | None = Field(default=None, ge=0, le=1)
 
 def messages_to_prompt(messages: list[Message]) -> str:
     if len(messages) == 1:
@@ -132,7 +139,45 @@ def create_app(service: Autopilot | None = None) -> FastAPI:
                 verification_queued=queued,
             ),
         )
+    
+    @app.get("/v1/stats")
+    def stats(request: Request) -> Stats:
+        service: Autopilot = request.app.state.service
+        reference = service.registry[service.routing.reference_model]
+        return compute_stats(service.db.fetch_all(), reference)
 
+    @app.get("/v1/routing-config")
+    def get_routing_config(request: Request) -> RoutingConfig:
+        return request.app.state.service.routing
+
+    @app.put("/v1/routing-config")
+    def update_routing_config(
+        update: RoutingUpdate,
+        request: Request,
+        x_admin_key: Annotated[str | None, Header()] = None,
+    ) -> RoutingConfig:
+        admin_key = Settings().admin_key
+        if not admin_key or not secrets.compare_digest(x_admin_key or "", admin_key):
+            raise HTTPException(status_code=403, detail="Invalid or missing admin key")
+
+        service: Autopilot = request.app.state.service
+        merged = service.routing.model_dump()
+        changes = update.model_dump(exclude_none=True)
+        merged["tiers"] = {**merged["tiers"], **changes.pop("tiers", {})}
+        merged.update(changes)
+
+        try:
+            new_config = RoutingConfig(**merged)
+            check_models_exist(new_config, service.registry)
+        except ValueError as error:
+            raise HTTPException(status_code=422, detail=str(error))
+
+        service.router.routing = new_config
+        service.routing = new_config
+        if "verify_sample_rate" in changes:
+            service.sample_rate = new_config.verify_sample_rate
+        return new_config
+    
     return app
 
 

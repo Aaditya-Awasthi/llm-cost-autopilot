@@ -1,3 +1,4 @@
+import httpx
 import pandas as pd
 import streamlit as st
 
@@ -8,7 +9,28 @@ from autopilot.stats import compute_stats, daily_costs
 
 st.set_page_config(page_title="LLM Cost Autopilot", layout="wide")
 st.title("LLM Cost Autopilot")
+API_URL = "http://127.0.0.1:8000/v1/completions"
 
+st.subheader("Try it")
+prompt = st.text_area("Prompt", height=100)
+if st.button("Send") and prompt.strip():
+    try:
+        reply = httpx.post(
+            API_URL,
+            json={"messages": [{"role": "user", "content": prompt}]},
+            timeout=120,
+        )
+        reply.raise_for_status()
+    except httpx.HTTPError as error:
+        st.error(f"API call failed (is uvicorn running?): {error}")
+    else:
+        data = reply.json()
+        info = data["autopilot"]
+        st.write(data["choices"][0]["message"]["content"])
+        st.caption(
+            f"Routed to {info['model']} (tier {info['tier']}): {info['reason']} "
+            f"· ${info['cost_usd']:.6f} · {info['latency_s']:.2f}s"
+        )
 routing = load_routing_config()
 reference = load_registry()[routing.reference_model]
 frame = Database().fetch_all()

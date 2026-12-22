@@ -41,15 +41,18 @@ class RoutingDecision(BaseModel):
     reason: str
 
 
+def check_models_exist(config: RoutingConfig, registry: dict[str, ModelConfig]) -> None:
+    names = [*config.tiers.values(), config.reference_model, config.judge_model]
+    unknown = [name for name in names if name not in registry]
+    if unknown:
+        raise ValueError(f"routing config uses models not in models.yaml: {unknown}")
+
+
 def load_routing_config(
     path: Path = ROUTING_PATH, registry: dict[str, ModelConfig] | None = None
 ) -> RoutingConfig:
     config = RoutingConfig(**yaml.safe_load(path.read_text(encoding="utf-8")))
-    known = registry if registry is not None else load_registry()
-    names = [*config.tiers.values(), config.reference_model, config.judge_model]
-    unknown = [name for name in names if name not in known]
-    if unknown:
-        raise ValueError(f"routing.yaml uses models not in models.yaml: {unknown}")
+    check_models_exist(config, registry if registry is not None else load_registry())
     return config
 
 

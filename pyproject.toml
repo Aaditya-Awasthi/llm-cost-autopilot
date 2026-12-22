@@ -25,7 +25,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest", "ruff","httpx"]
 train = ["sentence-transformers", "setfit", "datasets"]
-dashboard = ["streamlit"]
+dashboard = ["streamlit","httpx"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
